@@ -1,0 +1,28 @@
+{
+  "name": "luma-mcp-server",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Local stdio MCP server for the Luma API",
+  "scripts": {
+    "start": "bun path/index.ts",
+    "dev": "bun --watch path/index.ts",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "luma",
+    "stdio",
+    "typescript",
+    "bun"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "latest"
+  }
+}
